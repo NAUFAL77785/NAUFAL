@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naufal Aziz | Portfolio</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:110px;background:#071426}
+  body{min-height:100vh;background:linear-gradient(180deg,#071426,#0a2a4a) fixed;color:#AAB8C8;font-family:Arial,sans-serif;line-height:1.7}
+  body::before,body::after{content:"";position:fixed;left:0;right:0;bottom:0;z-index:-1;background-repeat:repeat-x;background-size:1200px 100%}
+  body::before{height:45vh;animation:ombak 18s linear infinite;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 300' preserveAspectRatio='none'%3E%3Cpath d='M0 100Q150 30 300 100T600 100T900 100T1200 100V300H0Z' fill='%23006b99' fill-opacity='.45'/%3E%3C/svg%3E")}
+  body::after{height:30vh;animation:ombak 11s linear infinite reverse;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 300' preserveAspectRatio='none'%3E%3Cpath d='M0 100Q150 170 300 100T600 100T900 100T1200 100V300H0Z' fill='%2300e5ff' fill-opacity='.22'/%3E%3C/svg%3E")}
+  @keyframes ombak{to{background-position-x:1200px}}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{color:#fff;line-height:1.25;margin-bottom:10px}
+  .nav{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:14px 6%;background:#0b1c33}
+  .logo b{background:#00E5FF;color:#071426;padding:8px 10px;border-radius:50%;margin-right:8px}
+  .menu{display:flex;flex-wrap:wrap;gap:16px}
+  section{max-width:1000px;margin:auto;padding:60px 22px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;align-items:center}
+  h1{font-size:clamp(2.2rem,7vw,3.6rem)}
+  .bulat{width:220px;height:220px;margin:auto;display:grid;place-items:center;border-radius:50%;border:5px solid #00E5FF;background:#142B45;box-shadow:0 0 30px #00E5FF66;font-size:4rem;font-weight:bold;color:#00E5FF}
+  .card{background:#142B45;border-radius:18px;padding:22px;transition:.3s}
+  .card:hover{transform:translateY(-6px);box-shadow:0 0 20px #00E5FF55}
+  .bar{height:8px;background:#071426;border-radius:8px;margin-bottom:12px}
+  .bar i{display:block;height:100%;background:#00E5FF;border-radius:8px;animation:isi 2s both}
+  @keyframes isi{from{width:0}}
+  .wa{position:fixed;right:18px;bottom:18px;background:#00E5FF;color:#071426;padding:12px 18px;border-radius:30px;font-weight:bold}
+  footer{text-align:center;padding:30px 20px 90px}
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+
+  /* ===== BUNGA SAKURA ===== */
+  .sakura{position:fixed;top:-30px;z-index:1;pointer-events:none;animation:gugur linear infinite}
+  .sakura i{display:block;width:100%;height:100%;background:linear-gradient(135deg,#fff0f6,#ff8fbd);border-radius:150% 0 150% 0;animation:putar ease-in-out infinite alternate}
+  @keyframes gugur{to{transform:translate(-18vw,112vh) rotate(360deg)}}
+  @keyframes putar{from{transform:translateX(-18px) rotateY(0) rotate(-20deg)}to{transform:translateX(18px) rotateY(180deg) rotate(40deg)}}
+  @media(prefers-reduced-motion:reduce){.sakura{display:none}}
+
+  /* ===== LATAR BELAKANG SAKURA ===== */
+  html{background:#1b0f2a}
+  body{background:radial-gradient(circle at 80% 18%,#fff3d6 0 45px,#ffd9e833 48px,transparent 130px),linear-gradient(180deg,#1b0f2a,#5a2650 55%,#b8577a) fixed}
+  body::before{height:40vh;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 300' preserveAspectRatio='none'%3E%3Cpath d='M0 180Q200 60 400 180T800 180T1200 180V300H0Z' fill='%232b1030' fill-opacity='.6'/%3E%3C/svg%3E");animation-duration:60s}
+  body::after{left:0;right:auto;top:55px;bottom:auto;width:min(420px,70vw);height:min(280px,47vw);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'%3E%3Cpath d='M0 20Q90 40 140 75T270 125M90 45Q95 75 80 95M180 95Q200 75 230 80' fill='none' stroke='%232b1520' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='39' cy='31' r='7' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='44' cy='37' r='8' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='69' cy='46' r='7' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='79' cy='53' r='13' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='103' cy='47' r='11' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='113' cy='48' r='13' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='127' cy='70' r='9' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='128' cy='67' r='13' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='165' cy='82' r='8' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='162' cy='83' r='9' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='193' cy='64' r='13' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='192' cy='74' r='11' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='209' cy='102' r='8' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='217' cy='105' r='7' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='246' cy='104' r='9' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='246' cy='120' r='8' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='95' cy='90' r='11' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='91' cy='90' r='10' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='57' cy='14' r='9' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='60' cy='8' r='7' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='143' cy='66' r='12' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='150' cy='68' r='11' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='232' cy='92' r='8' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='223' cy='84' r='10' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='260' cy='131' r='9' fill='%23ff9ec4' fill-opacity='.85'/%3E%3Ccircle cx='259' cy='128' r='10' fill='%23ff9ec4' fill-opacity='.85'/%3E%3C/svg%3E") no-repeat left top/contain;animation:ayun 6s ease-in-out infinite alternate;transform-origin:left top}
+  @keyframes ayun{to{transform:rotate(3deg)}}
+  .nav{background:#241030}
+  .logo b,.wa{background:#ff9ec4;color:#2b0f22}
+  .bulat{border-color:#ff9ec4;color:#ffd1e3;background:#3a1a3f;box-shadow:0 0 35px #ff9ec488}
+  .card{background:#2e1638e6;color:#f4dbe7}
+  .card:hover{box-shadow:0 0 22px #ff9ec488}
+  .bar{background:#1b0f2a}
+  .bar i{background:#ff9ec4}
+  section,footer{color:#f4dbe7}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#beranda"><b>NA</b>Naufal Aziz</a>
+  <nav class="menu"><a href="#beranda">Beranda</a><a href="#tentang">Profil</a><a href="#latar">Latar Belakang</a><a href="#kontak">Kontak</a></nav>
+</header>
+
+<section id="beranda" class="grid">
+  <div>
+    <p>Halo, selamat datang!</p>
+    <h1>Naufal Aziz</h1>
+    <p>Ini halaman perkenalan saya.</p>
+  </div>
+  <div class="bulat">NA</div>
+</section>
+
+<section id="tentang">
+  <h2>Siapa Saya?</h2>
+  <div class="grid">
+    <div class="card"><h3>Cerita Singkat</h3><p>Perkenalkan, nama saya Naufal Aziz. Saya adalah seorang mahasiswa yang sedang menempuh pendidikan di Program Studi S1 Ilmu Komputer. Saya memiliki semangat untuk terus belajar, menambah wawasan, dan mengembangkan kemampuan, khususnya di bidang teknologi dan komputer.</p><p>Hobi saya main bola.</p></div>
+    <div class="card">
+      <h3>Kemampuan</h3>
+      HTML 5%<div class="bar"><i style="width:5%"></i></div>
+      CSS 5%<div class="bar"><i style="width:5%"></i></div>
+      C++ 5%<div class="bar"><i style="width:5%"></i></div>
+    </div>
+  </div>
+</section>
+
+<section id="latar">
+  <h2>Latar Belakang</h2>
+  <div class="grid">
+    <div class="card"><h3>🏫 Sekolah</h3><p>INAR</p></div>
+    <div class="card"><h3>🎓 Pendidikan Sekarang</h3><p>ILMU KOMPUTER</p></div>
+    <div class="card"><h3>🎯 Tujuan</h3><p>Programmer</p></div>
+  </div>
+</section>
+
+<section id="kontak">
+  <h2>Ayo Terhubung</h2>
+  <div class="card">
+    <p>Gmail: <a href="mailto:aziznaufal602@gmail.com">aziznaufal602@gmail.com</a></p>
+    <p>WhatsApp: <a href="https://wa.me/6285210431375">6285210431375</a></p>
+  </div>
+</section>
+
+<footer>© 2026 <b>Naufal Aziz</b></footer>
+<a class="wa" href="https://wa.me/6285210431375">WA</a>
+
+<script>
+  for (let i = 0; i < 30; i++) {
+    const bunga = document.createElement("span");
+    const kelopak = document.createElement("i");
+    const ukuran = 9 + Math.random() * 10;
+    bunga.className = "sakura";
+    bunga.style.cssText = `left:${Math.random() * 115}%;width:${ukuran}px;height:${ukuran}px;animation-duration:${8 + Math.random() * 9}s;animation-delay:${-Math.random() * 15}s`;
+    kelopak.style.animationDuration = 2 + Math.random() * 2 + "s";
+    bunga.appendChild(kelopak);
+    document.body.appendChild(bunga);
+  }
+</script>
+</body>
+</html>
